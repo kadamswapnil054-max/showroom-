@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1027586891612",
+    "project_id": "showroom-1c9a5",
+    "storage_bucket": "showroom-1c9a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027586891612:android:af2b2554507a2c7ada2b99",
+        "android_client_info": {
+          "package_name": "com.showroom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGgUEgigxlZfC1TWe65MRZS1c7CGjalJk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
